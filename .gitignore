@@ -8,3 +8,15 @@ savegame.dat
 *.ggml
 llama.cpp/models
 llama.cpp/
+.vscode/
+*.swp
+*.DS_Store
+Thumbs.db
+*.tmp
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.pyc
+__pycache__/
