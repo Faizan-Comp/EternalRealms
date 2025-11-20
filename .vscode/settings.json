@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "/home/saif/Eternal Realms/llama.cpp",
+    "files.associations": {
+        "game.h": "c"
+    }
+}
