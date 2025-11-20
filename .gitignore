@@ -7,4 +7,4 @@ savegame.dat
 *.gguf
 *.ggml
 llama.cpp/models
-llama.cpp
+llama.cpp/
