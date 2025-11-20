@@ -1,0 +1,8 @@
+build/
+models/
+save/
+savegame.dat
+*.bin
+*.pth
+*.gguf
+*.ggml
